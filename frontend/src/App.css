@@ -1,0 +1,97 @@
+.App {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-header {
+  margin-bottom: 20px;
+}
+
+.tracker-container {
+  background-color: #3a3f47;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+}
+
+.tracking-input {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #444;
+  color: white;
+}
+
+.track-button, .notify-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.track-button:hover, .notify-button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: #ff6b6b;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.package-details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #555;
+  text-align: left;
+}
+
+.package-details h3 {
+  text-align: center;
+  color: #61dafb;
+}
+
+.status-indicator {
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.status-landed {
+  background-color: #28a745; /* Green */
+}
+
+.status-in-transit {
+  background-color: #ffc107; /* Amber/Yellow */
+  color: #333;
+}
+
+.status-delayed {
+  background-color: #dc3545; /* Red */
+}
+
+.notification-message {
+  color: #61dafb;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
