@@ -7,7 +7,7 @@ const port = 5000;
 
 // --- IMPORTANT ---
 // Replace <password> with your actual database password!
-const DB_URI = "mongodb+srv://hamballabeebcs25_db_user:ezQeXhnSWv2VCV6w@marstraking.tnmdu6q.mongodb.net/?appName=MarsTraking";
+const DB_URI = "mongodb+srv://hamballabeebcs25_db_user:<password>@marstraking.tnmdu6q.mongodb.net/?appName=MarsTraking"; //To connect to MongoDB Atlas input the password 
 
 // Middleware
 app.use(cors());
